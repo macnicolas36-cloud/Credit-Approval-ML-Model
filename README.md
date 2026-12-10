@@ -1,6 +1,6 @@
 # Credit Approval Classification
 
-> 🚧 **Work in progress:** exploratory data analysis is complete; preprocessing pipeline, model training and evaluation are in development.
+> **Work in progress:** exploratory data analysis is complete; preprocessing pipeline, model training and evaluation are in development.
 
 Predicting whether a credit card application will be **approved or rejected**, using real (anonymised) applications from the UCI Machine Learning Repository. The project is built as an end-to-end proof of concept, from raw data to an evaluated model.
 
